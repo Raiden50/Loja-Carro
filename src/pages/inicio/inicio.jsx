@@ -29,7 +29,7 @@ Por parcela: R$ ${valorParcela.toFixed(2)}`
       <div className="tabela">
 
         <img
-          src="../../../public/images/carro.png"
+          src="../../../public/images/ni.jpg"
           alt="carro"
           width={200}
         />
@@ -37,7 +37,7 @@ Por parcela: R$ ${valorParcela.toFixed(2)}`
         <div className="informacoes">
           <h2>Informações</h2>
 
-          <h3>VALOR DO CARRO</h3>
+          <h3>VALOR</h3>
           <input
             type="number"
             placeholder="Valor"
@@ -45,7 +45,7 @@ Por parcela: R$ ${valorParcela.toFixed(2)}`
             onChange={e => setValorCarro(Number(e.target.value))}
           />
 
-          <h3>DESCONTO (%)</h3>
+          <h3>DESCONTO</h3>
           <input
             type="number"
             placeholder="Desconto"
@@ -53,7 +53,7 @@ Por parcela: R$ ${valorParcela.toFixed(2)}`
             onChange={e => setDesconto(Number(e.target.value))}
           />
 
-          <h3>QUANTIDADE DE PARCELAS</h3>
+          <h3>PARCELAS</h3>
           <input
             type="number"
             placeholder="Parcelas"

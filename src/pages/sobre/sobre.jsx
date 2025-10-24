@@ -7,7 +7,7 @@ export default function Sobre(){
         <>
         <Cabecalho/>
         <div className="sobre">
-        <h1>Sobre nós</h1>
+        <h1>-Sobre nós-</h1>
         <p>
 Esta plataforma foi desenvolvida com o propósito de facilitar a sua vida e oferecer uma forma prática e intuitiva de entender melhor os custos reais do seu veículo. <br></br>
 Aqui, você pode utilizar nossa calculadora inteligente para estimar seus gastos de forma simples e rápida — basta inserir as informações sobre o seu carro, como consumo, manutenção, impostos e outros detalhes que desejar acompanhar.<br></br>
@@ -18,7 +18,7 @@ Nosso objetivo é proporcionar mais transparência, controle e consciência fina
 </div>
 <div className="card">
     <img src="../../../public/images/carro.png" alt="carro" width={70} />
-    <h2>Desenvolvido pelo aluno Thiago Souza Coelho da turma info B</h2>
+    <h2>-Desenvolvido pelo aluno Eduardo Quinto Serqueira da turma info B-</h2>
 </div>
         </>
     )
