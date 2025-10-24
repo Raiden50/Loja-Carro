@@ -1,0 +1,38 @@
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif; 
+    background-color: #a7a7a7;
+    color: #333;                 
+  }
+  
+  
+  .tabela {
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  
+    width: 50%;
+    margin: 10% auto 0; 
+                        
+  
+    
+    background-color: whitesmoke; 
+    border-radius: 10px;
+    padding: 20px; 
+    box-shadow: 5px 2px 0px rgba(40, 82, 221, 0.288); 
+  }
+  
+  .informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px; 
+  }

@@ -1,0 +1,32 @@
+.a{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao{
+    display: flex;
+    gap: 15px;
+}
+
+.bo{
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 246, 235);
+    border-radius: 12px;
+    height: 40px;
+    width: 120px;
+    font-size: 25px;
+    margin-right: 10px;
+}
